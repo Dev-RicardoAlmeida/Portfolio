@@ -568,3 +568,326 @@ section {
     opacity: 1;
     visibility: visible;
 }
+
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    section {
+        scroll-margin-top: 72px;
+    }
+
+    #menu_Fixo {
+        top: 8px;
+        left: 12px;
+        right: 12px;
+    }
+
+    #menu_Fixo.menu--compacto {
+        padding: 8px 12px;
+    }
+
+    .menu_Fixo_Nav {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .menu_Fixo_Nav a {
+        margin: 8px 7px;
+        font-size: 13px;
+    }
+
+    .menu_Fixo_Nav a::after {
+        bottom: -6px;
+        height: 3px;
+    }
+
+    .hero_Section {
+        min-height: 620px;
+        height: 100svh;
+        background: radial-gradient(
+            circle,
+            var(--fundo-claro) 0%,
+            var(--fundo-medio) 28%,
+            var(--fundo-principal) 72%
+        );
+    }
+
+    .logo_Hero_Section {
+        width: 132px;
+        margin-top: 64px;
+        margin-left: 20px;
+    }
+
+    .language_Buttons_Container {
+        margin: 64px 20px 0 0;
+    }
+
+    .language_Buttons_Container a {
+        margin: 0 4px;
+    }
+
+    .img_Language_Buttons {
+        width: 28px;
+    }
+
+    .hero {
+        width: 100%;
+        text-align: center;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .hero_Title {
+        margin: 0;
+        font-size: clamp(38px, 12vw, 52px);
+        line-height: 1.05;
+    }
+
+    .hero_Sub_Container {
+        justify-content: center;
+        margin-top: 12px;
+    }
+
+    .hero_Sub {
+        margin: 0;
+        font-size: clamp(16px, 5vw, 22px);
+    }
+
+    .links_Container {
+        margin: 0 0 32px 20px;
+    }
+
+    .links_Container a {
+        margin-right: 18px;
+    }
+
+    .links_Container img {
+        width: 30px;
+    }
+
+    .scroll_Container {
+        margin: 0 20px 32px 0;
+    }
+
+    .scroll_Container_Texto {
+        display: none;
+    }
+
+    .titulos_Sections {
+        width: auto;
+        margin: 48px 20px 24px;
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .container_Paragrafos_Sections {
+        flex-direction: column;
+        margin: 0 20px;
+        gap: 4px;
+    }
+
+    .paragrafos_Sections {
+        width: auto;
+        max-width: 100%;
+    }
+
+    .destaque_Sections_Container {
+        width: auto;
+        margin: 24px 20px 48px;
+        gap: 16px;
+    }
+
+    .destaque_Sections_Item {
+        width: 50%;
+        padding: 20px 12px;
+        box-sizing: border-box;
+    }
+
+    .destaque_Sections_Titulo {
+        font-size: 20px;
+    }
+
+    .cards_Servicos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin: 0 20px;
+    }
+
+    .card {
+        width: 100%;
+        min-width: 0;
+        height: 300px;
+        box-sizing: border-box;
+    }
+
+    .card_Servicos_Img {
+        width: 64px;
+    }
+
+    .card_Title {
+        font-size: 18px;
+    }
+
+    .card_List {
+        font-size: 14px;
+        margin: 0;
+    }
+
+    .banner_Servicos {
+        flex-direction: column;
+        align-items: stretch;
+        margin: 48px 20px -28px;
+        gap: 12px;
+    }
+
+    .banner_Servicos_Item {
+        width: 100%;
+        height: 76px;
+        box-sizing: border-box;
+    }
+
+    .banner_Servicos_Title {
+        font-size: 17px;
+    }
+
+    .carrossel_Skills {
+        padding: 110px 0 80px;
+    }
+
+    .carrossel_Skills_List {
+        gap: 48px;
+    }
+
+    .carrossel_Skills_Item img {
+        width: 56px;
+    }
+
+    .container_Projetos_Section {
+        flex-direction: column;
+        gap: 0;
+        margin: 72px 0 24px;
+        align-items: stretch;
+    }
+
+    .container_Projetos_Section .titulos_Sections {
+        margin-bottom: 16px;
+    }
+
+    .container_Projetos_Section .paragrafos_Sections {
+        margin: 0 20px;
+    }
+
+    .carrossel_Projetos_Section_Navegadores {
+        margin: 24px 20px 20px;
+    }
+
+    .carrossel_Projetos_Section {
+        margin: 0 0 72px 20px;
+        gap: 20px;
+    }
+
+    .carrossel_Projetos_Item {
+        flex-basis: calc(100vw - 52px);
+        max-width: 440px;
+    }
+
+    .carrossel_Projetos_Item img {
+        width: 100%;
+    }
+
+    .container_Sobre_Section {
+        flex-direction: column;
+        margin-top: 24px;
+    }
+
+    .paragrafo_Sobre {
+        width: auto;
+        margin: 0 20px;
+    }
+
+    .container_Foto_Sobre_Section {
+        margin: 48px 36px 16px 20px;
+        align-self: flex-start;
+    }
+
+    .foto_Sobre_Section {
+        width: min(320px, calc(100vw - 56px));
+        height: auto;
+    }
+
+    .container_Foto_Sobre_Section::before {
+        transform: translate(16px, -16px);
+    }
+
+    .container_Citacao_Section {
+        width: auto;
+        margin: 48px 20px;
+        padding: 24px 16px;
+        box-sizing: border-box;
+        background-color: var(--fundo-medio);
+        border-left: 4px solid var(--destaques);
+    }
+
+    .paragrafos_Citacao {
+        margin: 0 0 16px;
+        font-size: 20px;
+    }
+
+    .rodape {
+        margin: 72px 20px 0;
+        padding-bottom: 24px;
+    }
+
+    .rodape_Container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .rodape_Social_Media {
+        order: -1;
+        gap: 32px;
+    }
+
+    #seta_Topo {
+        right: 16px;
+        bottom: 16px;
+        width: 48px;
+        height: 48px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards_Servicos {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        max-width: 320px;
+        justify-self: center;
+    }
+
+    .destaque_Sections_Container {
+        flex-direction: column;
+    }
+
+    .destaque_Sections_Item {
+        width: 100%;
+    }
+
+    .menu_Fixo_Nav a {
+        margin-inline: 5px;
+        font-size: 12px;
+    }
+
+    .hero_Section_Container_Rodape {
+        padding-right: 0;
+    }
+
+    .scroll_Container {
+        margin-right: 12px;
+    }
+}
